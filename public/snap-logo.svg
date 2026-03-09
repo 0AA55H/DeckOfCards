@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Left card, tilted -10° -->
+  <g transform="rotate(-10, 32, 34)">
+    <rect x="12" y="10" width="32" height="44" rx="4" ry="4" fill="white" stroke="#1a1a1a" stroke-width="1.5"/>
+  </g>
+  <!-- Right card, tilted 10° -->
+  <g transform="rotate(10, 32, 34)">
+    <rect x="20" y="10" width="32" height="44" rx="4" ry="4" fill="white" stroke="#1a1a1a" stroke-width="1.5"/>
+    <!-- Spade symbol in amber/gold -->
+    <path d="M36 24 c0 0 -8 6 -8 12 c0 3 2 5 4.5 5 c2 0 3-1.5 3.5-3 c0.5 1.5 1.5 3 3.5 3 c2.5 0 4.5-2 4.5-5 c0-6 -8-12 -8-12z" fill="#f59e0b"/>
+    <rect x="35" y="40" width="2" height="4" rx="0.5" fill="#f59e0b"/>
+  </g>
+</svg>
